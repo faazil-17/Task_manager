@@ -1,0 +1,31 @@
+@use 'variables' as *;
+
+
+:root {
+--app-bg: #{$bg-light};
+--app-text: #{$text-dark};
+}
+
+
+:root[data-theme='dark'] {
+--app-bg: #{$bg-dark};
+--app-text: #{$text-light};
+}
+
+
+html, body, #root { height: 100%; }
+body { background: var(--app-bg); color: var(--app-text); }
+
+
+.maxw-500 { max-width: 500px; }
+.maxw-600 { max-width: 600px; }
+
+
+.card { background: var(--app-bg); color: var(--app-text); }
+.list-group-item { background: var(--app-bg); color: var(--app-text); }
+.navbar { border-bottom: 1px solid rgba(0,0,0,.05); }
+
+
+// Make React-Bootstrap inputs readable in dark mode
+.form-control, .form-select { background: var(--app-bg); color: var(--app-text); }
+.form-control::placeholder { color: rgba(128,128,128,.8); }
